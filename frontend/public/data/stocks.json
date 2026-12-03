@@ -82930,9 +82930,9 @@
         "汽機車零組件"
       ]
     },
-    "revenueYoY": 18.57,
-    "revenueMonth": "2026-10",
-    "revenueFirstSeen": "2026-11-21",
+    "revenueYoY": -5.91,
+    "revenueMonth": "2026-11",
+    "revenueFirstSeen": "2026-12-03",
     "fundamentals": {
       "_last_rev_attempt_ts": 1796291687,
       "revenueYoY": [
@@ -82983,6 +82983,10 @@
         {
           "date": "2026-10",
           "yoy": 18.58
+        },
+        {
+          "date": "2026-11",
+          "yoy": -5.91
         }
       ],
       "_last_fin_attempt_ts": 1795227512,
@@ -199593,9 +199597,9 @@
         "安全監控"
       ]
     },
-    "revenueYoY": -31.18,
-    "revenueMonth": "2026-10",
-    "revenueFirstSeen": "2026-11-14",
+    "revenueYoY": -14.26,
+    "revenueMonth": "2026-11",
+    "revenueFirstSeen": "2026-12-03",
     "fundamentals": {
       "_last_rev_attempt_ts": 1796291777,
       "revenueYoY": [
@@ -199646,6 +199650,10 @@
         {
           "date": "2026-10",
           "yoy": -31.19
+        },
+        {
+          "date": "2026-11",
+          "yoy": -14.26
         }
       ],
       "_last_fin_attempt_ts": 1794622651,
