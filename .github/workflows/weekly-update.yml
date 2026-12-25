@@ -115,7 +115,16 @@ jobs:
           FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
 
       - name: 跑 screeners + 推 admin Telegram（去重邏輯內建）
-        run: python -m scripts.screeners.runner
+        # exit 2 = 只有 Telegram 推送失敗 → 顯示 warning，不擋後面的 commit / deploy
+        # 其他非 0（例如 stocks 資料是空的）→ 照樣 fail，避免壞資料上線
+        run: |
+          rc=0
+          python -m scripts.screeners.runner || rc=$?
+          if [ "$rc" -eq 2 ]; then
+            echo "::warning::Telegram 推送失敗，資料照常 commit；下次執行會自動重推"
+            exit 0
+          fi
+          exit "$rc"
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

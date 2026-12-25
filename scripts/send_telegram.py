@@ -16,11 +16,15 @@ Telegram bot 發訊息 helper（給 send_notifications + screeners 用）
 import logging
 import os
 import sys
+import time
 from pathlib import Path
 
 import requests
 
 logger = logging.getLogger(__name__)
+
+# 暫時性錯誤（連線中斷 / 429 / 5xx）重試前的等待秒數；共嘗試 len + 1 次
+RETRY_DELAYS = (2, 5)
 
 
 def _load_env():
@@ -71,15 +75,24 @@ def send_message(text, parse_mode="HTML", disable_web_page_preview=True):
     if parse_mode:
         payload["parse_mode"] = parse_mode
 
-    try:
-        r = requests.post(url, json=payload, timeout=10)
-    except Exception as e:
-        logger.error("Telegram 發送例外：%s", e)
-        return False
-
-    if not r.ok:
-        logger.error("Telegram 發送失敗 (%d): %s", r.status_code, r.text[:200])
-        return False
+    r = None
+    for attempt in range(len(RETRY_DELAYS) + 1):
+        try:
+            r = requests.post(url, json=payload, timeout=10)
+            if r.ok:
+                break
+            err = f"HTTP {r.status_code}: {r.text[:200]}"
+            retryable = r.status_code == 429 or r.status_code >= 500
+        except requests.RequestException as e:
+            # requests 的例外訊息可能帶完整 URL，遮掉 token 避免寫進 log
+            err = str(e).replace(token, "***")
+            retryable = True
+        if not retryable or attempt == len(RETRY_DELAYS):
+            logger.error("Telegram 發送失敗：%s", err)
+            return False
+        logger.warning("Telegram 第 %d 次發送失敗，%d 秒後重試：%s",
+                       attempt + 1, RETRY_DELAYS[attempt], err)
+        time.sleep(RETRY_DELAYS[attempt])
 
     data = r.json()
     if not data.get("ok"):

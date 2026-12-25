@@ -3,7 +3,7 @@
 run_pipeline.py 四步驟資料管線
 執行：venv\Scripts\python.exe ..\scripts\run_pipeline.py
 """
-import json, logging, sys, time, re
+import json, logging, math, sys, time, re
 from pathlib import Path
 from datetime import datetime, timedelta
 from collections import Counter
@@ -132,8 +132,11 @@ def check_what_needs_refresh() -> dict:
         try:
             with open(stocks_path, encoding="utf-8") as f:
                 ss = json.load(f)
-            if ss:
-                ds = ss[0].get("date", "")
+            # Yahoo 是逐檔陸續 publish，不能只看第一支；
+            # 取「至少 90% 股票都已達到」的日期（允許少數停牌股落後）
+            dates = sorted((s.get("date") or "" for s in ss), reverse=True)
+            if dates:
+                ds = dates[math.ceil(len(dates) * 0.9) - 1]
                 if ds:
                     holdings_date = datetime.strptime(ds, "%Y-%m-%d").date()
         except Exception as e:
