@@ -334,14 +334,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -2,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 103,
@@ -786,6 +781,11 @@
         "date": "2026-12-24",
         "foreign": 4,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -517,
+        "trust": 0
       }
     ]
   },
@@ -1107,14 +1107,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -468,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -3,
@@ -1559,6 +1554,11 @@
         "date": "2026-12-24",
         "foreign": 70,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -21,
+        "trust": 0
       }
     ]
   },
@@ -1883,11 +1883,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 47,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 90,
@@ -2332,6 +2327,11 @@
         "date": "2026-12-24",
         "foreign": -102,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -70,
+        "trust": 0
       }
     ]
   },
@@ -2656,14 +2656,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 4,
+    "foreignBuyStreak": 5,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -1725,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 93,
@@ -3108,6 +3103,11 @@
         "date": "2026-12-24",
         "foreign": 1183,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 625,
+        "trust": -29
       }
     ]
   },
@@ -3432,14 +3432,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 5,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 15245,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 3211,
@@ -3884,6 +3879,11 @@
         "date": "2026-12-24",
         "foreign": 2085,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -184,
+        "trust": 0
       }
     ]
   },
@@ -4214,7 +4214,7 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 2,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
       {
@@ -4515,6 +4515,11 @@
       {
         "date": "2026-12-24",
         "foreign": 4,
+        "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 0,
         "trust": 0
       }
     ]
@@ -4848,13 +4853,8 @@
     },
     "companyProfile": {},
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 8,
+    "trustBuyStreak": 9,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -1323,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -659,
@@ -5299,6 +5299,11 @@
         "date": "2026-12-24",
         "foreign": -217,
         "trust": 200
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -527,
+        "trust": 100
       }
     ]
   },
@@ -5626,7 +5631,7 @@
     },
     "companyProfile": {},
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 7,
+    "trustBuyStreak": 8,
     "institutionalHistory": [
       {
         "date": "2026-09-29",
@@ -5927,6 +5932,11 @@
         "date": "2026-12-24",
         "foreign": -128,
         "trust": 50
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -176,
+        "trust": 117
       }
     ]
   },
@@ -6263,11 +6273,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 73,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 1216,
@@ -6712,6 +6717,11 @@
         "date": "2026-12-24",
         "foreign": -141,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -96,
+        "trust": 0
       }
     ]
   },
@@ -7055,11 +7065,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -55,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 26,
@@ -7504,6 +7509,11 @@
         "date": "2026-12-24",
         "foreign": -13,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -12,
+        "trust": 0
       }
     ]
   },
@@ -7837,14 +7847,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 7,
+    "foreignBuyStreak": 8,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -181,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -147,
@@ -8289,6 +8294,11 @@
         "date": "2026-12-24",
         "foreign": 57,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 24,
+        "trust": 0
       }
     ]
   },
@@ -8616,13 +8626,8 @@
     },
     "companyProfile": {},
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 7,
+    "trustBuyStreak": 8,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -467,
-        "trust": 2
-      },
       {
         "date": "2026-08-17",
         "foreign": 859,
@@ -9067,6 +9072,11 @@
         "date": "2026-12-24",
         "foreign": -2499,
         "trust": 3625
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -1779,
+        "trust": 3532
       }
     ]
   },
@@ -10056,14 +10066,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 2,
-    "trustBuyStreak": 5,
+    "foreignBuyStreak": 0,
+    "trustBuyStreak": 6,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 12527,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -4662,
@@ -10508,6 +10513,11 @@
         "date": "2026-12-24",
         "foreign": 934,
         "trust": 14
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -735,
+        "trust": 16
       }
     ]
   },
@@ -10833,14 +10843,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 237,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 218,
@@ -11285,6 +11290,11 @@
         "date": "2026-12-24",
         "foreign": 423,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 252,
+        "trust": 0
       }
     ]
   },
@@ -11644,14 +11654,9 @@
       "auditor": "正風聯合會計師事務所",
       "englishName": "FRG"
     },
-    "foreignBuyStreak": 3,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -13,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 25,
@@ -12096,6 +12101,11 @@
         "date": "2026-12-24",
         "foreign": 9,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -51,
+        "trust": 0
       }
     ]
   },
@@ -12415,14 +12425,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 3,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -265,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 269,
@@ -12867,6 +12872,11 @@
         "date": "2026-12-24",
         "foreign": 115,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -15,
+        "trust": 0
       }
     ]
   },
@@ -13237,14 +13247,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 7,
-    "trustBuyStreak": 0,
+    "foreignBuyStreak": 0,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -1014,
-        "trust": 115
-      },
       {
         "date": "2026-08-17",
         "foreign": 6225,
@@ -13689,6 +13694,11 @@
         "date": "2026-12-24",
         "foreign": 136,
         "trust": -139
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -49,
+        "trust": 371
       }
     ]
   },
@@ -14024,14 +14034,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 2684,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -4321,
@@ -14476,6 +14481,11 @@
         "date": "2026-12-24",
         "foreign": 96,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -336,
+        "trust": 0
       }
     ]
   },
@@ -14802,14 +14812,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 6,
-    "trustBuyStreak": 7,
+    "foreignBuyStreak": 0,
+    "trustBuyStreak": 8,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -281,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 100,
@@ -15254,6 +15259,11 @@
         "date": "2026-12-24",
         "foreign": 251,
         "trust": 243
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -257,
+        "trust": 308
       }
     ]
   },
@@ -15573,14 +15583,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
-    "trustBuyStreak": 7,
+    "foreignBuyStreak": 1,
+    "trustBuyStreak": 8,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -2008,
-        "trust": 14
-      },
       {
         "date": "2026-08-17",
         "foreign": -1878,
@@ -16024,7 +16029,12 @@
       {
         "date": "2026-12-24",
         "foreign": -82,
-        "trust": 175
+        "trust": 135
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 206,
+        "trust": 99
       }
     ]
   },
@@ -16372,14 +16382,9 @@
       "auditor": "勤業眾信聯合會計師事務所",
       "englishName": "KLF"
     },
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -34,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -17,
@@ -16823,6 +16828,11 @@
       {
         "date": "2026-12-24",
         "foreign": 5,
+        "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -43,
         "trust": 0
       }
     ]
@@ -17947,14 +17957,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -8,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -171,
@@ -18399,6 +18404,11 @@
         "date": "2026-12-24",
         "foreign": 228,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -137,
+        "trust": -6
       }
     ]
   },
@@ -18725,7 +18735,7 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
       {
@@ -19097,6 +19107,11 @@
         "date": "2026-12-24",
         "foreign": 31,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -2,
+        "trust": 0
       }
     ]
   },
@@ -19444,14 +19459,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 2,
+    "foreignBuyStreak": 3,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -111,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 287,
@@ -19896,6 +19906,11 @@
         "date": "2026-12-24",
         "foreign": 14,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 50,
+        "trust": 0
       }
     ]
   },
@@ -20230,13 +20245,8 @@
       "englishName": "HIWIN"
     },
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 1,
+    "trustBuyStreak": 2,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 461,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 1482,
@@ -20680,7 +20690,12 @@
       {
         "date": "2026-12-24",
         "foreign": -4670,
-        "trust": 1426
+        "trust": 1436
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -1336,
+        "trust": 552
       }
     ]
   },
@@ -21008,13 +21023,8 @@
     },
     "companyProfile": {},
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 0,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 6343,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 16306,
@@ -21459,6 +21469,11 @@
         "date": "2026-12-24",
         "foreign": -674,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -1577,
+        "trust": 297
       }
     ]
   },
@@ -21795,11 +21810,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 306,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -100,
@@ -22244,6 +22254,11 @@
         "date": "2026-12-24",
         "foreign": -692,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -1513,
+        "trust": 0
       }
     ]
   },
@@ -22566,11 +22581,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 331,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 106,
@@ -23014,6 +23024,11 @@
       {
         "date": "2026-12-24",
         "foreign": -494,
+        "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -865,
         "trust": 0
       }
     ]
@@ -24063,14 +24078,9 @@
       "auditor": "資誠聯合會計師事務所",
       "englishName": "HON HAI"
     },
-    "foreignBuyStreak": 0,
-    "trustBuyStreak": 7,
+    "foreignBuyStreak": 1,
+    "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 3072,
-        "trust": -2552
-      },
       {
         "date": "2026-08-17",
         "foreign": -9037,
@@ -24515,6 +24525,11 @@
         "date": "2026-12-24",
         "foreign": -7023,
         "trust": 12528
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 2318,
+        "trust": -1898
       }
     ]
   },
@@ -24869,14 +24884,9 @@
       "auditor": "勤業眾信聯合會計師事務所",
       "englishName": "Mirle"
     },
-    "foreignBuyStreak": 0,
-    "trustBuyStreak": 8,
+    "foreignBuyStreak": 1,
+    "trustBuyStreak": 9,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 1778,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 889,
@@ -25321,6 +25331,11 @@
         "date": "2026-12-24",
         "foreign": -7079,
         "trust": 1939
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 1262,
+        "trust": 724
       }
     ]
   },
@@ -25647,14 +25662,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 570,
-        "trust": 211
-      },
       {
         "date": "2026-08-17",
         "foreign": 391,
@@ -26099,6 +26109,11 @@
         "date": "2026-12-24",
         "foreign": -105,
         "trust": -10
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 254,
+        "trust": 0
       }
     ]
   },
@@ -26696,6 +26711,11 @@
         "date": "2026-12-24",
         "foreign": -15,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -1,
+        "trust": 0
       }
     ]
   },
@@ -27022,14 +27042,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -668,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -789,
@@ -27474,6 +27489,11 @@
         "date": "2026-12-24",
         "foreign": -51,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 35,
+        "trust": 0
       }
     ]
   },
@@ -27800,14 +27820,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -441,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -673,
@@ -28252,6 +28267,11 @@
         "date": "2026-12-24",
         "foreign": -262,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 114,
+        "trust": 0
       }
     ]
   },
@@ -28604,14 +28624,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 13,
+    "foreignBuyStreak": 14,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 137,
-        "trust": 2
-      },
       {
         "date": "2026-08-17",
         "foreign": 636,
@@ -29056,6 +29071,11 @@
         "date": "2026-12-24",
         "foreign": 201,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 14,
+        "trust": -5
       }
     ]
   },
@@ -29377,14 +29397,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
-    "trustBuyStreak": 1,
+    "foreignBuyStreak": 1,
+    "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -416,
-        "trust": 41
-      },
       {
         "date": "2026-08-17",
         "foreign": 82,
@@ -29829,6 +29844,11 @@
         "date": "2026-12-24",
         "foreign": -108,
         "trust": 303
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 35,
+        "trust": -2
       }
     ]
   },
@@ -30201,14 +30221,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 1431,
-        "trust": -15
-      },
       {
         "date": "2026-08-17",
         "foreign": 4071,
@@ -30653,6 +30668,11 @@
         "date": "2026-12-24",
         "foreign": 126,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 80,
+        "trust": -5
       }
     ]
   },
@@ -31019,11 +31039,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-06-12",
-        "foreign": -63,
-        "trust": 0
-      },
       {
         "date": "2026-06-15",
         "foreign": 63,
@@ -31468,6 +31483,11 @@
         "date": "2026-12-24",
         "foreign": -1,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 0,
+        "trust": 0
       }
     ]
   },
@@ -31813,11 +31833,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -55,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -3,
@@ -32262,6 +32277,11 @@
         "date": "2026-12-24",
         "foreign": -5,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -146,
+        "trust": 0
       }
     ]
   },
@@ -32635,14 +32655,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 1699,
-        "trust": 4
-      },
       {
         "date": "2026-08-17",
         "foreign": -360,
@@ -33087,6 +33102,11 @@
         "date": "2026-12-24",
         "foreign": -2950,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 297,
+        "trust": -26
       }
     ]
   },
@@ -33469,14 +33489,9 @@
       "auditor": "安侯建業聯合會計師事務所",
       "englishName": "Compal"
     },
-    "foreignBuyStreak": 5,
-    "trustBuyStreak": 0,
+    "foreignBuyStreak": 0,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 47850,
-        "trust": -47
-      },
       {
         "date": "2026-08-17",
         "foreign": 10764,
@@ -33921,6 +33936,11 @@
         "date": "2026-12-24",
         "foreign": 218,
         "trust": -2287
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -1153,
+        "trust": 169
       }
     ]
   },
@@ -34247,14 +34267,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 1382,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 966,
@@ -34699,6 +34714,11 @@
         "date": "2026-12-24",
         "foreign": 738,
         "trust": -21
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 323,
+        "trust": 0
       }
     ]
   },
@@ -35054,11 +35074,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 255,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 752,
@@ -35503,6 +35518,11 @@
         "date": "2026-12-24",
         "foreign": -139,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -87,
+        "trust": 0
       }
     ]
   },
@@ -35846,11 +35866,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -2,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -1,
@@ -36295,6 +36310,11 @@
         "date": "2026-12-24",
         "foreign": -6,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -1,
+        "trust": 0
       }
     ]
   },
@@ -36617,11 +36637,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 458,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -193,
@@ -37066,6 +37081,11 @@
         "date": "2026-12-24",
         "foreign": -138,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -108,
+        "trust": 0
       }
     ]
   },
@@ -37268,11 +37288,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-07-13",
-        "foreign": 24,
-        "trust": 0
-      },
       {
         "date": "2026-07-14",
         "foreign": 20,
@@ -37717,6 +37732,11 @@
         "date": "2026-12-24",
         "foreign": -17,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -7,
+        "trust": 0
       }
     ]
   },
@@ -38050,11 +38070,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -295,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 214,
@@ -38499,6 +38514,11 @@
         "date": "2026-12-24",
         "foreign": -38,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -127,
+        "trust": 0
       }
     ]
   },
@@ -38821,11 +38841,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -214,
-        "trust": -2
-      },
       {
         "date": "2026-08-17",
         "foreign": 643,
@@ -39270,6 +39285,11 @@
         "date": "2026-12-24",
         "foreign": -15,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -32,
+        "trust": -1
       }
     ]
   },
@@ -39599,11 +39619,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -105,
-        "trust": -2
-      },
       {
         "date": "2026-08-17",
         "foreign": 158,
@@ -40048,6 +40063,11 @@
         "date": "2026-12-24",
         "foreign": -19,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -11,
+        "trust": -1
       }
     ]
   },
@@ -40374,7 +40394,7 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
       {
@@ -40675,6 +40695,11 @@
       {
         "date": "2026-12-24",
         "foreign": -2,
+        "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 3,
         "trust": 0
       }
     ]
@@ -41011,14 +41036,9 @@
       "auditor": "勤業眾信聯合會計師事務所",
       "englishName": "PACC"
     },
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -351,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 354,
@@ -41463,6 +41483,11 @@
         "date": "2026-12-24",
         "foreign": 368,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 210,
+        "trust": 0
       }
     ]
   },
@@ -41799,11 +41824,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 256,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 8,
@@ -42248,6 +42268,11 @@
         "date": "2026-12-24",
         "foreign": -128,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -230,
+        "trust": 0
       }
     ]
   },
@@ -42567,14 +42592,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 2,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -114,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -76,
@@ -43019,6 +43039,11 @@
         "date": "2026-12-24",
         "foreign": 33,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -75,
+        "trust": 0
       }
     ]
   },
@@ -43362,11 +43387,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -461,
-        "trust": -4
-      },
       {
         "date": "2026-08-17",
         "foreign": 72,
@@ -43811,6 +43831,11 @@
         "date": "2026-12-24",
         "foreign": -148,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -41,
+        "trust": -2
       }
     ]
   },
@@ -44132,14 +44157,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -2826,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 1302,
@@ -44584,6 +44604,11 @@
         "date": "2026-12-24",
         "foreign": 107,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -436,
+        "trust": 0
       }
     ]
   },
@@ -44911,13 +44936,8 @@
     },
     "companyProfile": {},
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 9,
+    "trustBuyStreak": 10,
     "institutionalHistory": [
-      {
-        "date": "2026-05-28",
-        "foreign": -108,
-        "trust": 0
-      },
       {
         "date": "2026-05-29",
         "foreign": 479,
@@ -45362,6 +45382,11 @@
         "date": "2026-12-24",
         "foreign": -162,
         "trust": 560
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -349,
+        "trust": 410
       }
     ]
   },
@@ -45688,11 +45713,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-03",
-        "foreign": 256,
-        "trust": 0
-      },
       {
         "date": "2026-08-04",
         "foreign": 259,
@@ -46137,6 +46157,11 @@
         "date": "2026-12-24",
         "foreign": -27,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -36,
+        "trust": 0
       }
     ]
   },
@@ -46481,11 +46506,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -18956,
-        "trust": -52
-      },
       {
         "date": "2026-08-17",
         "foreign": -12779,
@@ -46930,6 +46950,11 @@
         "date": "2026-12-24",
         "foreign": -222,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -1986,
+        "trust": -18
       }
     ]
   },
@@ -47266,13 +47291,8 @@
     },
     "companyProfile": {},
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 4,
+    "trustBuyStreak": 5,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -6584,
-        "trust": -5000
-      },
       {
         "date": "2026-08-17",
         "foreign": 20770,
@@ -47717,6 +47737,11 @@
         "date": "2026-12-24",
         "foreign": -2524,
         "trust": 2528
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -3971,
+        "trust": 3268
       }
     ]
   },
@@ -48045,14 +48070,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 6,
+    "foreignBuyStreak": 7,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -8,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -3,
@@ -48497,6 +48517,11 @@
         "date": "2026-12-24",
         "foreign": 18,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 3,
+        "trust": 0
       }
     ]
   },
@@ -48823,14 +48848,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 3,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-03",
-        "foreign": 4,
-        "trust": 0
-      },
       {
         "date": "2026-08-04",
         "foreign": -1,
@@ -49275,6 +49295,11 @@
         "date": "2026-12-24",
         "foreign": 23,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -30,
+        "trust": 0
       }
     ]
   },
@@ -49594,14 +49619,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 4,
-    "trustBuyStreak": 1,
+    "foreignBuyStreak": 5,
+    "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 194,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 318,
@@ -50046,6 +50066,11 @@
         "date": "2026-12-24",
         "foreign": 277,
         "trust": 40
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 337,
+        "trust": 0
       }
     ]
   },
@@ -50248,11 +50273,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-06-29",
-        "foreign": -133,
-        "trust": -37
-      },
       {
         "date": "2026-06-30",
         "foreign": -130,
@@ -50697,6 +50717,11 @@
         "date": "2026-12-24",
         "foreign": -54,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -77,
+        "trust": 0
       }
     ]
   },
@@ -51019,11 +51044,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -1148,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -538,
@@ -51468,6 +51488,11 @@
         "date": "2026-12-24",
         "foreign": -678,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -672,
+        "trust": -100
       }
     ]
   },
@@ -51787,14 +51812,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -60,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 156,
@@ -52239,6 +52259,11 @@
         "date": "2026-12-24",
         "foreign": 1,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -208,
+        "trust": 0
       }
     ]
   },
@@ -52575,14 +52600,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 5,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 873,
-        "trust": 3
-      },
       {
         "date": "2026-08-17",
         "foreign": 231,
@@ -53027,6 +53047,11 @@
         "date": "2026-12-24",
         "foreign": 35,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -193,
+        "trust": 0
       }
     ]
   },
@@ -53353,14 +53378,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 3,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -4,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -2,
@@ -53805,6 +53825,11 @@
         "date": "2026-12-24",
         "foreign": 58,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -69,
+        "trust": 0
       }
     ]
   },
@@ -54139,13 +54164,8 @@
       "englishName": "TAC"
     },
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 8,
+    "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -374,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 49,
@@ -54590,6 +54610,11 @@
         "date": "2026-12-24",
         "foreign": -272,
         "trust": 50
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -342,
+        "trust": 0
       }
     ]
   },
@@ -54924,11 +54949,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -10,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -86,
@@ -55373,6 +55393,11 @@
         "date": "2026-12-24",
         "foreign": -9,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -14,
+        "trust": 0
       }
     ]
   },
@@ -55690,14 +55715,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -84,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 112,
@@ -56142,6 +56162,11 @@
         "date": "2026-12-24",
         "foreign": -25,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 32,
+        "trust": 0
       }
     ]
   },
@@ -56479,13 +56504,8 @@
     },
     "companyProfile": {},
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 7,
+    "trustBuyStreak": 8,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 1322,
-        "trust": -4
-      },
       {
         "date": "2026-08-17",
         "foreign": 1790,
@@ -56930,6 +56950,11 @@
         "date": "2026-12-24",
         "foreign": -638,
         "trust": 1972
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -1211,
+        "trust": 2578
       }
     ]
   },
@@ -57257,13 +57282,8 @@
     },
     "companyProfile": {},
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 1,
+    "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 168,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 81,
@@ -57708,6 +57728,11 @@
         "date": "2026-12-24",
         "foreign": -50,
         "trust": 100
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -22,
+        "trust": 0
       }
     ]
   },
@@ -58048,14 +58073,9 @@
       "auditor": "勤業眾信聯合會計師事務所",
       "englishName": "MOSA"
     },
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -906,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -334,
@@ -58500,6 +58520,11 @@
         "date": "2026-12-24",
         "foreign": -19,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 34,
+        "trust": 0
       }
     ]
   },
@@ -58817,14 +58842,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 3,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 0,
@@ -59269,6 +59289,11 @@
         "date": "2026-12-24",
         "foreign": 29,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -12,
+        "trust": 0
       }
     ]
   },
@@ -59598,11 +59623,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -150,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 142,
@@ -60047,6 +60067,11 @@
         "date": "2026-12-24",
         "foreign": -2,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -200,
+        "trust": 0
       }
     ]
   },
@@ -60403,11 +60428,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -819,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 651,
@@ -60852,6 +60872,11 @@
         "date": "2026-12-24",
         "foreign": -459,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -2363,
+        "trust": 0
       }
     ]
   },
@@ -61225,14 +61250,9 @@
       "auditor": "資誠聯合會計師事務所",
       "englishName": "Altek"
     },
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 319,
-        "trust": 2
-      },
       {
         "date": "2026-08-17",
         "foreign": -348,
@@ -61677,6 +61697,11 @@
         "date": "2026-12-24",
         "foreign": 4,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -208,
+        "trust": -4
       }
     ]
   },
@@ -62036,14 +62061,9 @@
       "auditor": "資誠聯合會計師事務所",
       "englishName": "MHC"
     },
-    "foreignBuyStreak": 0,
-    "trustBuyStreak": 7,
+    "foreignBuyStreak": 1,
+    "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 9690,
-        "trust": 1
-      },
       {
         "date": "2026-08-17",
         "foreign": -1994,
@@ -62488,6 +62508,11 @@
         "date": "2026-12-24",
         "foreign": -1326,
         "trust": 11026
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 433,
+        "trust": -1929
       }
     ]
   },
@@ -62869,14 +62894,9 @@
       "auditor": "安侯建業聯合會計師事務所",
       "englishName": "Pegatron"
     },
-    "foreignBuyStreak": 6,
-    "trustBuyStreak": 0,
+    "foreignBuyStreak": 0,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -48,
-        "trust": 2422
-      },
       {
         "date": "2026-08-17",
         "foreign": -9553,
@@ -63321,6 +63341,11 @@
         "date": "2026-12-24",
         "foreign": 1433,
         "trust": -841
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -1451,
+        "trust": 5107
       }
     ]
   },
@@ -63657,14 +63682,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -12,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -12,
@@ -64109,6 +64129,11 @@
         "date": "2026-12-24",
         "foreign": 88,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 133,
+        "trust": 0
       }
     ]
   },
@@ -64437,14 +64462,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
-    "trustBuyStreak": 14,
+    "foreignBuyStreak": 1,
+    "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 422,
-        "trust": -33
-      },
       {
         "date": "2026-08-17",
         "foreign": 65,
@@ -64888,7 +64908,12 @@
       {
         "date": "2026-12-24",
         "foreign": -1713,
-        "trust": 422
+        "trust": 1488
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 1571,
+        "trust": -2951
       }
     ]
   },
@@ -65221,14 +65246,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 39638,
-        "trust": -74
-      },
       {
         "date": "2026-08-17",
         "foreign": 6084,
@@ -65673,6 +65693,11 @@
         "date": "2026-12-24",
         "foreign": 2266,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 4253,
+        "trust": -191
       }
     ]
   },
@@ -65994,14 +66019,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 7,
+    "foreignBuyStreak": 8,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 67,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 23,
@@ -66446,6 +66466,11 @@
         "date": "2026-12-24",
         "foreign": 5,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 5,
+        "trust": 0
       }
     ]
   },
@@ -66765,14 +66790,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -26,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -86,
@@ -67217,6 +67237,11 @@
         "date": "2026-12-24",
         "foreign": 361,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 72,
+        "trust": 0
       }
     ]
   },
@@ -67558,11 +67583,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -41,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 60,
@@ -68007,6 +68027,11 @@
         "date": "2026-12-24",
         "foreign": -107,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -55,
+        "trust": 0
       }
     ]
   },
@@ -68340,14 +68365,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 135,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 2311,
@@ -68792,6 +68812,11 @@
         "date": "2026-12-24",
         "foreign": 350,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 121,
+        "trust": 0
       }
     ]
   },
@@ -69125,14 +69150,9 @@
       "auditor": "安侯建業聯合會計師事務所",
       "englishName": "BMC"
     },
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -19,
-        "trust": -6
-      },
       {
         "date": "2026-08-17",
         "foreign": 193,
@@ -69577,6 +69597,11 @@
         "date": "2026-12-24",
         "foreign": 126,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -49,
+        "trust": 0
       }
     ]
   },
@@ -69896,7 +69921,7 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
       {
@@ -70298,6 +70323,11 @@
         "date": "2026-12-24",
         "foreign": 71,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -12,
+        "trust": 0
       }
     ]
   },
@@ -70631,14 +70661,9 @@
       "auditor": "勤業眾信聯合會計師事務所",
       "englishName": "HARVATEK CORPOR"
     },
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -17,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 300,
@@ -71083,6 +71108,11 @@
         "date": "2026-12-24",
         "foreign": -6,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 66,
+        "trust": 0
       }
     ]
   },
@@ -71402,14 +71432,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 1034,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -429,
@@ -71854,6 +71879,11 @@
         "date": "2026-12-24",
         "foreign": -31,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 37,
+        "trust": 0
       }
     ]
   },
@@ -72180,14 +72210,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
-    "trustBuyStreak": 1,
+    "foreignBuyStreak": 1,
+    "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 920,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 146,
@@ -72632,6 +72657,11 @@
         "date": "2026-12-24",
         "foreign": -200,
         "trust": 23
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 317,
+        "trust": 0
       }
     ]
   },
@@ -72960,14 +72990,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 303,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 165,
@@ -73412,6 +73437,11 @@
         "date": "2026-12-24",
         "foreign": -21,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 273,
+        "trust": 0
       }
     ]
   },
@@ -73739,14 +73769,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 2,
+    "foreignBuyStreak": 3,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -22289,
-        "trust": 1474
-      },
       {
         "date": "2026-08-17",
         "foreign": -2334,
@@ -74191,6 +74216,11 @@
         "date": "2026-12-24",
         "foreign": 1332,
         "trust": -1488
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 2315,
+        "trust": -307
       }
     ]
   },
@@ -74529,11 +74559,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -659,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 2897,
@@ -74978,6 +75003,11 @@
         "date": "2026-12-24",
         "foreign": -223,
         "trust": -69
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -314,
+        "trust": 0
       }
     ]
   },
@@ -75323,13 +75353,8 @@
       "englishName": "NDB"
     },
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 0,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -1172,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -395,
@@ -75774,6 +75799,11 @@
         "date": "2026-12-24",
         "foreign": -250,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -736,
+        "trust": 1223
       }
     ]
   },
@@ -76093,14 +76123,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 297,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 110,
@@ -76545,6 +76570,11 @@
         "date": "2026-12-24",
         "foreign": -22,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 109,
+        "trust": 0
       }
     ]
   },
@@ -76876,11 +76906,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -1249,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -102,
@@ -77325,6 +77350,11 @@
         "date": "2026-12-24",
         "foreign": -23,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -7,
+        "trust": 0
       }
     ]
   },
@@ -77644,14 +77674,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 171,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 3,
@@ -78096,6 +78121,11 @@
         "date": "2026-12-24",
         "foreign": -103,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 127,
+        "trust": 0
       }
     ]
   },
@@ -78436,14 +78466,9 @@
       "auditor": "安侯建業聯合會計師事務所",
       "englishName": "ACTER"
     },
-    "foreignBuyStreak": 1,
-    "trustBuyStreak": 8,
+    "foreignBuyStreak": 0,
+    "trustBuyStreak": 9,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 183,
-        "trust": -152
-      },
       {
         "date": "2026-08-17",
         "foreign": -11,
@@ -78888,6 +78913,11 @@
         "date": "2026-12-24",
         "foreign": 27,
         "trust": 46
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -170,
+        "trust": 242
       }
     ]
   },
@@ -79221,14 +79251,9 @@
       "auditor": "資信聯合會計師事務所",
       "englishName": "L & K"
     },
-    "foreignBuyStreak": 1,
-    "trustBuyStreak": 0,
+    "foreignBuyStreak": 2,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -371,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 335,
@@ -79673,6 +79698,11 @@
         "date": "2026-12-24",
         "foreign": 315,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 286,
+        "trust": 42
       }
     ]
   },
@@ -80011,11 +80041,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 78,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 47,
@@ -80460,6 +80485,11 @@
         "date": "2026-12-24",
         "foreign": -4,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -4,
+        "trust": 0
       }
     ]
   },
@@ -80780,13 +80810,8 @@
     },
     "companyProfile": {},
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 1,
+    "trustBuyStreak": 2,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -5,
-        "trust": -9
-      },
       {
         "date": "2026-08-17",
         "foreign": -28,
@@ -81231,6 +81256,11 @@
         "date": "2026-12-24",
         "foreign": -58,
         "trust": 22
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -215,
+        "trust": 53
       }
     ]
   },
@@ -81564,14 +81594,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 3306,
-        "trust": -8
-      },
       {
         "date": "2026-08-17",
         "foreign": -338,
@@ -82016,6 +82041,11 @@
         "date": "2026-12-24",
         "foreign": 3,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -151,
+        "trust": -25
       }
     ]
   },
@@ -82358,14 +82388,9 @@
       "auditor": "資誠聯合會計師事務所",
       "englishName": "CHICONY"
     },
-    "foreignBuyStreak": 7,
-    "trustBuyStreak": 0,
+    "foreignBuyStreak": 0,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 1020,
-        "trust": 20
-      },
       {
         "date": "2026-08-17",
         "foreign": -483,
@@ -82810,6 +82835,11 @@
         "date": "2026-12-24",
         "foreign": 418,
         "trust": -130
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -70,
+        "trust": 925
       }
     ]
   },
@@ -83134,13 +83164,8 @@
     },
     "companyProfile": {},
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 12,
+    "trustBuyStreak": 13,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -1345,
-        "trust": -4
-      },
       {
         "date": "2026-08-17",
         "foreign": -636,
@@ -83585,6 +83610,11 @@
         "date": "2026-12-24",
         "foreign": -418,
         "trust": 5147
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -812,
+        "trust": 6207
       }
     ]
   },
@@ -83907,11 +83937,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 376,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 118,
@@ -84356,6 +84381,11 @@
         "date": "2026-12-24",
         "foreign": -97,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -21,
+        "trust": 0
       }
     ]
   },
@@ -84689,14 +84719,9 @@
       "auditor": "安侯建業聯合會計師事務所",
       "englishName": "FSP"
     },
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 24,
-        "trust": -4
-      },
       {
         "date": "2026-08-17",
         "foreign": -25,
@@ -85141,6 +85166,11 @@
         "date": "2026-12-24",
         "foreign": 13,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 102,
+        "trust": -162
       }
     ]
   },
@@ -85484,11 +85514,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-06-22",
-        "foreign": 3,
-        "trust": 0
-      },
       {
         "date": "2026-06-23",
         "foreign": -23,
@@ -85933,6 +85958,11 @@
         "date": "2026-12-24",
         "foreign": -10,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -4,
+        "trust": 0
       }
     ]
   },
@@ -86266,13 +86296,8 @@
     },
     "companyProfile": {},
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 16,
+    "trustBuyStreak": 17,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -43,
-        "trust": -4
-      },
       {
         "date": "2026-08-17",
         "foreign": -627,
@@ -86717,6 +86742,11 @@
         "date": "2026-12-24",
         "foreign": -1116,
         "trust": 2936
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -162,
+        "trust": 587
       }
     ]
   },
@@ -87050,14 +87080,9 @@
       "auditor": "勤業眾信聯合會計師事務所",
       "englishName": "PT TECH."
     },
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 21,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 13,
@@ -87502,6 +87527,11 @@
         "date": "2026-12-24",
         "foreign": 28,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -20,
+        "trust": 0
       }
     ]
   },
@@ -87821,14 +87851,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 3,
+    "foreignBuyStreak": 4,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -933,
-        "trust": -281
-      },
       {
         "date": "2026-08-17",
         "foreign": -690,
@@ -88273,6 +88298,11 @@
         "date": "2026-12-24",
         "foreign": 245,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 456,
+        "trust": -438
       }
     ]
   },
@@ -88602,11 +88632,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-07-02",
-        "foreign": 11,
-        "trust": 0
-      },
       {
         "date": "2026-07-03",
         "foreign": 46,
@@ -89051,6 +89076,11 @@
         "date": "2026-12-24",
         "foreign": -1,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -10,
+        "trust": 0
       }
     ]
   },
@@ -89382,13 +89412,8 @@
     },
     "companyProfile": {},
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 3,
+    "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -455,
-        "trust": -3
-      },
       {
         "date": "2026-08-17",
         "foreign": 705,
@@ -89833,6 +89858,11 @@
         "date": "2026-12-24",
         "foreign": -408,
         "trust": 8
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -32,
+        "trust": -2
       }
     ]
   },
@@ -90162,11 +90192,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -346,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -76,
@@ -90611,6 +90636,11 @@
         "date": "2026-12-24",
         "foreign": -66,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -55,
+        "trust": 0
       }
     ]
   },
@@ -90944,14 +90974,9 @@
       "auditor": "安侯建業聯合會計師事務所",
       "englishName": "AcBel"
     },
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -1144,
-        "trust": -7
-      },
       {
         "date": "2026-08-17",
         "foreign": -2072,
@@ -91396,6 +91421,11 @@
         "date": "2026-12-24",
         "foreign": 159,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 102,
+        "trust": -28
       }
     ]
   },
@@ -91722,14 +91752,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 216,
-        "trust": -1
-      },
       {
         "date": "2026-08-17",
         "foreign": -68,
@@ -92174,6 +92199,11 @@
         "date": "2026-12-24",
         "foreign": -99,
         "trust": -1
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 435,
+        "trust": -505
       }
     ]
   },
@@ -92516,14 +92546,9 @@
       "auditor": "勤業眾信聯合會計師事務所",
       "englishName": "Ezconn"
     },
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -94,
-        "trust": 125
-      },
       {
         "date": "2026-08-17",
         "foreign": -290,
@@ -92968,6 +92993,11 @@
         "date": "2026-12-24",
         "foreign": 125,
         "trust": -82
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 95,
+        "trust": -50
       }
     ]
   },
@@ -93297,11 +93327,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-06-11",
-        "foreign": -47,
-        "trust": 0
-      },
       {
         "date": "2026-06-12",
         "foreign": -30,
@@ -93746,6 +93771,11 @@
         "date": "2026-12-24",
         "foreign": 0,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -1,
+        "trust": 0
       }
     ]
   },
@@ -94103,14 +94133,9 @@
       "auditor": "安侯建業聯合會計師事務所",
       "englishName": "Phison"
     },
-    "foreignBuyStreak": 4,
-    "trustBuyStreak": 0,
+    "foreignBuyStreak": 0,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -2576,
-        "trust": -611
-      },
       {
         "date": "2026-08-17",
         "foreign": -493,
@@ -94555,6 +94580,11 @@
         "date": "2026-12-24",
         "foreign": 287,
         "trust": -2
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -425,
+        "trust": 1319
       }
     ]
   },
@@ -94876,14 +94906,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 2,
-    "trustBuyStreak": 0,
+    "foreignBuyStreak": 0,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 349,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -61,
@@ -95328,6 +95353,11 @@
         "date": "2026-12-24",
         "foreign": 84,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -226,
+        "trust": 4
       }
     ]
   },
@@ -95668,11 +95698,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 105,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -28,
@@ -96117,6 +96142,11 @@
         "date": "2026-12-24",
         "foreign": -124,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -16,
+        "trust": 0
       }
     ]
   },
@@ -96458,14 +96488,9 @@
       "auditor": "勤業眾信聯合會計師事務所",
       "englishName": "SUNPLUS"
     },
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -135,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -126,
@@ -96910,6 +96935,11 @@
         "date": "2026-12-24",
         "foreign": 206,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -159,
+        "trust": 0
       }
     ]
   },
@@ -97249,11 +97279,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 276,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -273,
@@ -97698,6 +97723,11 @@
         "date": "2026-12-24",
         "foreign": -303,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -47,
+        "trust": 0
       }
     ]
   },
@@ -98022,13 +98052,8 @@
     },
     "companyProfile": {},
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 0,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 412,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 173,
@@ -98473,6 +98498,11 @@
         "date": "2026-12-24",
         "foreign": -492,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -347,
+        "trust": 1
       }
     ]
   },
@@ -98811,11 +98841,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -51,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 725,
@@ -99260,6 +99285,11 @@
         "date": "2026-12-24",
         "foreign": -868,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -145,
+        "trust": 0
       }
     ]
   },
@@ -99586,11 +99616,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -125,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 46,
@@ -100035,6 +100060,11 @@
         "date": "2026-12-24",
         "foreign": -6,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -25,
+        "trust": 0
       }
     ]
   },
@@ -100367,14 +100397,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 7,
-    "trustBuyStreak": 0,
+    "foreignBuyStreak": 0,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -1253,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -732,
@@ -100819,6 +100844,11 @@
         "date": "2026-12-24",
         "foreign": 191,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -173,
+        "trust": 174
       }
     ]
   },
@@ -101154,14 +101184,9 @@
       "auditor": "安永聯合會計師事務所",
       "englishName": "PXI"
     },
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -195,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -124,
@@ -101606,6 +101631,11 @@
         "date": "2026-12-24",
         "foreign": -265,
         "trust": -1
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 517,
+        "trust": -65
       }
     ]
   },
@@ -102551,14 +102581,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 4,
-    "trustBuyStreak": 1,
+    "foreignBuyStreak": 5,
+    "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 207,
-        "trust": 7
-      },
       {
         "date": "2026-08-17",
         "foreign": -13,
@@ -103003,6 +103028,11 @@
         "date": "2026-12-24",
         "foreign": 39,
         "trust": 43
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 99,
+        "trust": -8
       }
     ]
   },
@@ -103350,11 +103380,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -468,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 193,
@@ -103799,6 +103824,11 @@
         "date": "2026-12-24",
         "foreign": -77,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -51,
+        "trust": 0
       }
     ]
   },
@@ -104126,13 +104156,8 @@
     },
     "companyProfile": {},
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 7,
+    "trustBuyStreak": 8,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -81,
-        "trust": -1
-      },
       {
         "date": "2026-08-17",
         "foreign": 22,
@@ -104577,6 +104602,11 @@
         "date": "2026-12-24",
         "foreign": -13,
         "trust": 19
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -40,
+        "trust": 20
       }
     ]
   },
@@ -104929,14 +104959,9 @@
       "auditor": "勤業眾信聯合會計師事務所",
       "englishName": "NTC"
     },
-    "foreignBuyStreak": 0,
-    "trustBuyStreak": 0,
+    "foreignBuyStreak": 1,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -352,
-        "trust": -3
-      },
       {
         "date": "2026-08-17",
         "foreign": 406,
@@ -105381,6 +105406,11 @@
         "date": "2026-12-24",
         "foreign": -1996,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 425,
+        "trust": 3
       }
     ]
   },
@@ -105703,13 +105733,8 @@
     },
     "companyProfile": {},
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 7,
+    "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -219,
-        "trust": -8
-      },
       {
         "date": "2026-08-17",
         "foreign": -56,
@@ -106154,6 +106179,11 @@
         "date": "2026-12-24",
         "foreign": -99,
         "trust": 512
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -39,
+        "trust": -96
       }
     ]
   },
@@ -106480,11 +106510,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 2039,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 1073,
@@ -106929,6 +106954,11 @@
         "date": "2026-12-24",
         "foreign": -688,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -16,
+        "trust": 0
       }
     ]
   },
@@ -107259,11 +107289,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 179,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -1,
@@ -107708,6 +107733,11 @@
         "date": "2026-12-24",
         "foreign": -49,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -89,
+        "trust": 0
       }
     ]
   },
@@ -108046,14 +108076,9 @@
       "auditor": "安侯建業聯合會計師事務所",
       "englishName": "Insyde"
     },
-    "foreignBuyStreak": 0,
-    "trustBuyStreak": 5,
+    "foreignBuyStreak": 1,
+    "trustBuyStreak": 6,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -21,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -50,
@@ -108498,6 +108523,11 @@
         "date": "2026-12-24",
         "foreign": -60,
         "trust": 155
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 146,
+        "trust": 84
       }
     ]
   },
@@ -108820,11 +108850,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-05-22",
-        "foreign": -709,
-        "trust": 0
-      },
       {
         "date": "2026-05-25",
         "foreign": -409,
@@ -109269,6 +109294,11 @@
         "date": "2026-12-24",
         "foreign": -14,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -13,
+        "trust": 0
       }
     ]
   },
@@ -109595,14 +109625,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
-    "trustBuyStreak": 0,
+    "foreignBuyStreak": 1,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -208,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 6,
@@ -110047,6 +110072,11 @@
         "date": "2026-12-24",
         "foreign": -58,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 11,
+        "trust": 1
       }
     ]
   },
@@ -110325,11 +110355,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -1601,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 37,
@@ -110774,6 +110799,11 @@
         "date": "2026-12-24",
         "foreign": -180,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -13,
+        "trust": 0
       }
     ]
   },
@@ -110971,7 +111001,7 @@
       "auditor": "資誠聯合會計師事務所",
       "englishName": "ZEITEC"
     },
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
       {
@@ -111388,6 +111418,11 @@
         "date": "2026-12-24",
         "foreign": 0,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 1,
+        "trust": 0
       }
     ]
   },
@@ -111707,14 +111742,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -21,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -21,
@@ -112159,6 +112189,11 @@
         "date": "2026-12-24",
         "foreign": -113,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 6,
+        "trust": 0
       }
     ]
   },
@@ -112480,14 +112515,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 833,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -488,
@@ -112932,6 +112962,11 @@
         "date": "2026-12-24",
         "foreign": -178,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 59,
+        "trust": 0
       }
     ]
   },
@@ -113254,13 +113289,8 @@
     },
     "companyProfile": {},
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 4,
+    "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -6205,
-        "trust": -79
-      },
       {
         "date": "2026-08-17",
         "foreign": 1647,
@@ -113705,6 +113735,11 @@
         "date": "2026-12-24",
         "foreign": -5686,
         "trust": 4488
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -1369,
+        "trust": -107
       }
     ]
   },
@@ -114026,14 +114061,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 157,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 360,
@@ -114478,6 +114508,11 @@
         "date": "2026-12-24",
         "foreign": 14,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 306,
+        "trust": 0
       }
     ]
   },
@@ -114799,14 +114834,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 289,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -345,
@@ -115251,6 +115281,11 @@
         "date": "2026-12-24",
         "foreign": 33,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 147,
+        "trust": 0
       }
     ]
   },
@@ -115578,13 +115613,8 @@
     },
     "companyProfile": {},
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 5,
+    "trustBuyStreak": 6,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -342,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 642,
@@ -116029,6 +116059,11 @@
         "date": "2026-12-24",
         "foreign": -896,
         "trust": 524
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -405,
+        "trust": 1850
       }
     ]
   },
@@ -116362,14 +116397,9 @@
       "auditor": "勤業眾信聯合會計師事務所",
       "englishName": "GCE"
     },
-    "foreignBuyStreak": 5,
+    "foreignBuyStreak": 6,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -1314,
-        "trust": 1360
-      },
       {
         "date": "2026-08-17",
         "foreign": 371,
@@ -116814,6 +116844,11 @@
         "date": "2026-12-24",
         "foreign": 462,
         "trust": -163
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 1023,
+        "trust": -73
       }
     ]
   },
@@ -117147,14 +117182,9 @@
       "auditor": "勤業眾信聯合會計師事務所",
       "englishName": "Tripod"
     },
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -394,
-        "trust": 109
-      },
       {
         "date": "2026-08-17",
         "foreign": -761,
@@ -117599,6 +117629,11 @@
         "date": "2026-12-24",
         "foreign": 202,
         "trust": -221
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 1209,
+        "trust": -755
       }
     ]
   },
@@ -117928,11 +117963,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -675,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 198,
@@ -118377,6 +118407,11 @@
         "date": "2026-12-24",
         "foreign": -260,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -106,
+        "trust": 0
       }
     ]
   },
@@ -118699,11 +118734,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-07-27",
-        "foreign": 365,
-        "trust": 0
-      },
       {
         "date": "2026-07-28",
         "foreign": 448,
@@ -119148,6 +119178,11 @@
         "date": "2026-12-24",
         "foreign": -366,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -190,
+        "trust": 0
       }
     ]
   },
@@ -119475,11 +119510,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 316,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 707,
@@ -119924,6 +119954,11 @@
         "date": "2026-12-24",
         "foreign": -3022,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -1320,
+        "trust": 0
       }
     ]
   },
@@ -120264,14 +120299,9 @@
       "auditor": "勤業眾信聯合會計師事務所",
       "englishName": "HSB"
     },
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -1119,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 125,
@@ -120716,6 +120746,11 @@
         "date": "2026-12-24",
         "foreign": -324,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 1091,
+        "trust": -1435
       }
     ]
   },
@@ -121038,11 +121073,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 66,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -273,
@@ -121487,6 +121517,11 @@
         "date": "2026-12-24",
         "foreign": -366,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -234,
+        "trust": 0
       }
     ]
   },
@@ -121867,14 +121902,9 @@
       "auditor": "安侯建業聯合會計師事務所",
       "englishName": "Qisda"
     },
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -3660,
-        "trust": -9
-      },
       {
         "date": "2026-08-17",
         "foreign": -2252,
@@ -122319,6 +122349,11 @@
         "date": "2026-12-24",
         "foreign": -524,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 4016,
+        "trust": -3917
       }
     ]
   },
@@ -122669,14 +122704,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 5,
-    "trustBuyStreak": 0,
+    "foreignBuyStreak": 0,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 11128,
-        "trust": -336
-      },
       {
         "date": "2026-08-17",
         "foreign": -13548,
@@ -123121,6 +123151,11 @@
         "date": "2026-12-24",
         "foreign": 100,
         "trust": -914
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -1826,
+        "trust": 5491
       }
     ]
   },
@@ -123453,11 +123488,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 470,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 15131,
@@ -123902,6 +123932,11 @@
         "date": "2026-12-24",
         "foreign": -4843,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -524,
+        "trust": 0
       }
     ]
   },
@@ -124233,11 +124268,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -1866,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 694,
@@ -124682,6 +124712,11 @@
         "date": "2026-12-24",
         "foreign": -1911,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -371,
+        "trust": 0
       }
     ]
   },
@@ -125023,11 +125058,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 84,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -14,
@@ -125472,6 +125502,11 @@
         "date": "2026-12-24",
         "foreign": -841,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -189,
+        "trust": 0
       }
     ]
   },
@@ -125804,14 +125839,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 1663,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -6232,
@@ -126256,6 +126286,11 @@
         "date": "2026-12-24",
         "foreign": -1180,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 843,
+        "trust": 0
       }
     ]
   },
@@ -126577,14 +126612,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 5,
-    "trustBuyStreak": 1,
+    "foreignBuyStreak": 0,
+    "trustBuyStreak": 2,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 447,
-        "trust": -169
-      },
       {
         "date": "2026-08-17",
         "foreign": -212,
@@ -127029,6 +127059,11 @@
         "date": "2026-12-24",
         "foreign": 517,
         "trust": 104
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -178,
+        "trust": 82
       }
     ]
   },
@@ -127352,14 +127387,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 424,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -19,
@@ -127804,6 +127834,11 @@
         "date": "2026-12-24",
         "foreign": -117,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 115,
+        "trust": 0
       }
     ]
   },
@@ -128134,14 +128169,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 4,
-    "trustBuyStreak": 7,
+    "foreignBuyStreak": 0,
+    "trustBuyStreak": 8,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -831,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -598,
@@ -128586,6 +128616,11 @@
         "date": "2026-12-24",
         "foreign": 646,
         "trust": 1050
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -245,
+        "trust": 854
       }
     ]
   },
@@ -128939,14 +128974,9 @@
       "auditor": "安侯建業聯合會計師事務所",
       "englishName": "Zyxel Group"
     },
-    "foreignBuyStreak": 1,
-    "trustBuyStreak": 0,
+    "foreignBuyStreak": 2,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 875,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -1429,
@@ -129391,6 +129421,11 @@
         "date": "2026-12-24",
         "foreign": 2607,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 2121,
+        "trust": 2
       }
     ]
   },
@@ -129712,14 +129747,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
-    "trustBuyStreak": 0,
+    "foreignBuyStreak": 1,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 186,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -30,
@@ -130164,6 +130194,11 @@
         "date": "2026-12-24",
         "foreign": -330,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 662,
+        "trust": 1
       }
     ]
   },
@@ -130501,14 +130536,9 @@
       "auditor": "資誠聯合會計師事務所",
       "englishName": "SERCOMM"
     },
-    "foreignBuyStreak": 7,
-    "trustBuyStreak": 2,
+    "foreignBuyStreak": 8,
+    "trustBuyStreak": 3,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -5641,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -2137,
@@ -130953,6 +130983,11 @@
         "date": "2026-12-24",
         "foreign": 3041,
         "trust": 230
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 5610,
+        "trust": 117
       }
     ]
   },
@@ -131282,11 +131317,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 568,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -155,
@@ -131731,6 +131761,11 @@
         "date": "2026-12-24",
         "foreign": -927,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -104,
+        "trust": 0
       }
     ]
   },
@@ -132054,14 +132089,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 5,
+    "foreignBuyStreak": 6,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-07-27",
-        "foreign": 121,
-        "trust": 0
-      },
       {
         "date": "2026-07-28",
         "foreign": 30,
@@ -132506,6 +132536,11 @@
         "date": "2026-12-24",
         "foreign": 31,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 17,
+        "trust": 0
       }
     ]
   },
@@ -132825,14 +132860,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -37,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -9,
@@ -133277,6 +133307,11 @@
         "date": "2026-12-24",
         "foreign": 15,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -61,
+        "trust": 0
       }
     ]
   },
@@ -133615,14 +133650,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 868,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 362,
@@ -134067,6 +134097,11 @@
         "date": "2026-12-24",
         "foreign": 21,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 167,
+        "trust": 0
       }
     ]
   },
@@ -134387,13 +134422,8 @@
     },
     "companyProfile": {},
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 11,
+    "trustBuyStreak": 12,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -395,
-        "trust": -37
-      },
       {
         "date": "2026-08-17",
         "foreign": -1720,
@@ -134838,6 +134868,11 @@
         "date": "2026-12-24",
         "foreign": -5566,
         "trust": 11784
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -6160,
+        "trust": 15663
       }
     ]
   },
@@ -135164,14 +135199,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 70,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -26,
@@ -135616,6 +135646,11 @@
         "date": "2026-12-24",
         "foreign": -96,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 79,
+        "trust": 0
       }
     ]
   },
@@ -135955,13 +135990,8 @@
       "englishName": "WPG"
     },
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 12,
+    "trustBuyStreak": 13,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -4690,
-        "trust": 101
-      },
       {
         "date": "2026-08-17",
         "foreign": -923,
@@ -136406,6 +136436,11 @@
         "date": "2026-12-24",
         "foreign": -12347,
         "trust": 20663
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -13829,
+        "trust": 17812
       }
     ]
   },
@@ -136734,14 +136769,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 17,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -14,
@@ -137186,6 +137216,11 @@
         "date": "2026-12-24",
         "foreign": 2,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -1,
+        "trust": 0
       }
     ]
   },
@@ -137507,14 +137542,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
-    "trustBuyStreak": 0,
+    "foreignBuyStreak": 0,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -4580,
-        "trust": 390
-      },
       {
         "date": "2026-08-17",
         "foreign": -5790,
@@ -137959,6 +137989,11 @@
         "date": "2026-12-24",
         "foreign": 887,
         "trust": -6
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -120,
+        "trust": 78
       }
     ]
   },
@@ -138285,14 +138320,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 524,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 25,
@@ -138737,6 +138767,11 @@
         "date": "2026-12-24",
         "foreign": -24,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 22,
+        "trust": 0
       }
     ]
   },
@@ -139067,14 +139102,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 3,
-    "trustBuyStreak": 3,
+    "foreignBuyStreak": 4,
+    "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 866,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -255,
@@ -139519,6 +139549,11 @@
         "date": "2026-12-24",
         "foreign": 691,
         "trust": 80
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 710,
+        "trust": -46
       }
     ]
   },
@@ -139861,14 +139896,9 @@
       "auditor": "群智聯合會計師事務所",
       "englishName": "Genesis"
     },
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-07-02",
-        "foreign": 35,
-        "trust": 0
-      },
       {
         "date": "2026-07-03",
         "foreign": -5,
@@ -140313,6 +140343,11 @@
         "date": "2026-12-24",
         "foreign": -37,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 256,
+        "trust": 0
       }
     ]
   },
@@ -140642,11 +140677,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 0,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -1,
@@ -141091,6 +141121,11 @@
         "date": "2026-12-24",
         "foreign": -23,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -1,
+        "trust": 0
       }
     ]
   },
@@ -141420,11 +141455,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 4,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 2,
@@ -141869,6 +141899,11 @@
         "date": "2026-12-24",
         "foreign": 0,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -30,
+        "trust": 0
       }
     ]
   },
@@ -142095,11 +142130,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-10",
-        "foreign": 1,
-        "trust": 0
-      },
       {
         "date": "2026-08-11",
         "foreign": 17,
@@ -142544,6 +142574,11 @@
         "date": "2026-12-24",
         "foreign": -14,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -7,
+        "trust": 0
       }
     ]
   },
@@ -142759,7 +142794,7 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
       {
@@ -143060,6 +143095,11 @@
       {
         "date": "2026-12-24",
         "foreign": 68,
+        "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 377,
         "trust": 0
       }
     ]
@@ -143780,6 +143820,11 @@
         "date": "2026-12-24",
         "foreign": -14,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -11,
+        "trust": 0
       }
     ]
   },
@@ -144099,14 +144144,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 2,
-    "trustBuyStreak": 0,
+    "foreignBuyStreak": 0,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 156,
-        "trust": 11
-      },
       {
         "date": "2026-08-17",
         "foreign": 104,
@@ -144551,6 +144591,11 @@
         "date": "2026-12-24",
         "foreign": 305,
         "trust": -137
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -172,
+        "trust": 29
       }
     ]
   },
@@ -144888,14 +144933,9 @@
       "auditor": "資誠聯合會計師事務所",
       "englishName": "C SUN"
     },
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -143,
-        "trust": -1
-      },
       {
         "date": "2026-08-17",
         "foreign": 797,
@@ -145340,6 +145380,11 @@
         "date": "2026-12-24",
         "foreign": -36,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 59,
+        "trust": 0
       }
     ]
   },
@@ -145665,14 +145710,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 23,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 137,
@@ -146117,6 +146157,11 @@
         "date": "2026-12-24",
         "foreign": -44,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 7,
+        "trust": 0
       }
     ]
   },
@@ -146450,11 +146495,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 1115,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 1971,
@@ -146899,6 +146939,11 @@
         "date": "2026-12-24",
         "foreign": -50,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -15,
+        "trust": 0
       }
     ]
   },
@@ -147222,14 +147267,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -32,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 72,
@@ -147674,6 +147714,11 @@
         "date": "2026-12-24",
         "foreign": -3,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 203,
+        "trust": -203
       }
     ]
   },
@@ -147996,11 +148041,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-04-24",
-        "foreign": 193,
-        "trust": 0
-      },
       {
         "date": "2026-04-27",
         "foreign": -46,
@@ -148445,6 +148485,11 @@
         "date": "2026-12-24",
         "foreign": -252,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -241,
+        "trust": 0
       }
     ]
   },
@@ -148771,14 +148816,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 155,
-        "trust": -184
-      },
       {
         "date": "2026-08-17",
         "foreign": 80,
@@ -149223,6 +149263,11 @@
         "date": "2026-12-24",
         "foreign": -46,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 28,
+        "trust": 0
       }
     ]
   },
@@ -149556,14 +149601,9 @@
       "auditor": "資誠聯合會計師事務所",
       "englishName": "ALL RING"
     },
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 241,
-        "trust": 333
-      },
       {
         "date": "2026-08-17",
         "foreign": 116,
@@ -150008,6 +150048,11 @@
         "date": "2026-12-24",
         "foreign": 440,
         "trust": -513
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 273,
+        "trust": -234
       }
     ]
   },
@@ -150334,11 +150379,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -5,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 11,
@@ -150783,6 +150823,11 @@
         "date": "2026-12-24",
         "foreign": -47,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -15,
+        "trust": 0
       }
     ]
   },
@@ -150973,11 +151018,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -42,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -10,
@@ -151422,6 +151462,11 @@
         "date": "2026-12-24",
         "foreign": -24,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -11,
+        "trust": 0
       }
     ]
   },
@@ -151744,11 +151789,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -390,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -210,
@@ -152193,6 +152233,11 @@
         "date": "2026-12-24",
         "foreign": -14,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -4,
+        "trust": 0
       }
     ]
   },
@@ -152530,14 +152575,9 @@
       "auditor": "資誠聯合會計師事務所",
       "englishName": "EPISIL"
     },
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -774,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -29,
@@ -152982,6 +153022,11 @@
         "date": "2026-12-24",
         "foreign": -9,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 41,
+        "trust": 0
       }
     ]
   },
@@ -153322,14 +153367,9 @@
       "auditor": "安侯建業聯合會計師事務所",
       "englishName": "SAS"
     },
-    "foreignBuyStreak": 1,
-    "trustBuyStreak": 0,
+    "foreignBuyStreak": 0,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -77,
-        "trust": -29
-      },
       {
         "date": "2026-08-17",
         "foreign": -1700,
@@ -153774,6 +153814,11 @@
         "date": "2026-12-24",
         "foreign": 128,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -470,
+        "trust": 577
       }
     ]
   },
@@ -154107,14 +154152,9 @@
       "auditor": "安永聯合會計師事務所",
       "englishName": "WAFER WORKS"
     },
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -11752,
-        "trust": 515
-      },
       {
         "date": "2026-08-17",
         "foreign": -2832,
@@ -154559,6 +154599,11 @@
         "date": "2026-12-24",
         "foreign": 137,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 777,
+        "trust": 0
       }
     ]
   },
@@ -154880,14 +154925,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 2,
+    "foreignBuyStreak": 3,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -1576,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 1284,
@@ -155332,6 +155372,11 @@
         "date": "2026-12-24",
         "foreign": 57,
         "trust": -129
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 1617,
+        "trust": -108
       }
     ]
   },
@@ -155672,14 +155717,9 @@
       "auditor": "安侯建業聯合會計師事務所",
       "englishName": "TSC"
     },
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -268,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 808,
@@ -156124,6 +156164,11 @@
         "date": "2026-12-24",
         "foreign": -47,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 280,
+        "trust": 0
       }
     ]
   },
@@ -156446,11 +156491,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 73,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -207,
@@ -156895,6 +156935,11 @@
         "date": "2026-12-24",
         "foreign": -29,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -18,
+        "trust": 0
       }
     ]
   },
@@ -157228,14 +157273,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 448,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 156,
@@ -157680,6 +157720,11 @@
         "date": "2026-12-24",
         "foreign": -1577,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 410,
+        "trust": 0
       }
     ]
   },
@@ -158015,14 +158060,9 @@
       "auditor": "勤業眾信聯合會計師事務所",
       "englishName": "SMP"
     },
-    "foreignBuyStreak": 0,
-    "trustBuyStreak": 9,
+    "foreignBuyStreak": 1,
+    "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 476,
-        "trust": 8
-      },
       {
         "date": "2026-08-17",
         "foreign": -18,
@@ -158467,6 +158507,11 @@
         "date": "2026-12-24",
         "foreign": -129,
         "trust": 298
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 73,
+        "trust": -171
       }
     ]
   },
@@ -158799,14 +158844,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 8,
-    "trustBuyStreak": 0,
+    "foreignBuyStreak": 0,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 736,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -747,
@@ -159251,6 +159291,11 @@
         "date": "2026-12-24",
         "foreign": 5,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -23,
+        "trust": 1
       }
     ]
   },
@@ -159570,14 +159615,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 28,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 55,
@@ -160022,6 +160062,11 @@
         "date": "2026-12-24",
         "foreign": 11,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -21,
+        "trust": 0
       }
     ]
   },
@@ -160346,14 +160391,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 3,
-    "trustBuyStreak": 0,
+    "foreignBuyStreak": 4,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 82,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 569,
@@ -160798,6 +160838,11 @@
         "date": "2026-12-24",
         "foreign": 265,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 153,
+        "trust": 110
       }
     ]
   },
@@ -161117,14 +161162,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
-    "trustBuyStreak": 0,
+    "foreignBuyStreak": 0,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -71,
-        "trust": 85
-      },
       {
         "date": "2026-08-17",
         "foreign": 652,
@@ -161569,6 +161609,11 @@
         "date": "2026-12-24",
         "foreign": 286,
         "trust": -241
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -136,
+        "trust": 172
       }
     ]
   },
@@ -161920,13 +161965,8 @@
       "englishName": "GIGABYTE"
     },
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 9,
+    "trustBuyStreak": 10,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 5116,
-        "trust": -4
-      },
       {
         "date": "2026-08-17",
         "foreign": -7888,
@@ -162371,6 +162411,11 @@
         "date": "2026-12-24",
         "foreign": -811,
         "trust": 2011
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -3796,
+        "trust": 6916
       }
     ]
   },
@@ -162721,14 +162766,9 @@
       "auditor": "資誠聯合會計師事務所",
       "englishName": "MSI"
     },
-    "foreignBuyStreak": 0,
-    "trustBuyStreak": 1,
+    "foreignBuyStreak": 1,
+    "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -4856,
-        "trust": -4
-      },
       {
         "date": "2026-08-17",
         "foreign": -7647,
@@ -163173,6 +163213,11 @@
         "date": "2026-12-24",
         "foreign": -368,
         "trust": 352
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 4853,
+        "trust": -6200
       }
     ]
   },
@@ -163864,6 +163909,11 @@
         "date": "2026-12-24",
         "foreign": 0,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -9,
+        "trust": 0
       }
     ]
   },
@@ -164194,14 +164244,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -14,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -5,
@@ -164646,6 +164691,11 @@
         "date": "2026-12-24",
         "foreign": -13,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 74,
+        "trust": 0
       }
     ]
   },
@@ -164968,11 +165018,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 90,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 649,
@@ -165417,6 +165462,11 @@
         "date": "2026-12-24",
         "foreign": -118,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -100,
+        "trust": 0
       }
     ]
   },
@@ -165739,11 +165789,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -5,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 23,
@@ -166188,6 +166233,11 @@
         "date": "2026-12-24",
         "foreign": -4,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -16,
+        "trust": 0
       }
     ]
   },
@@ -166505,14 +166555,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 5,
-    "trustBuyStreak": 0,
+    "foreignBuyStreak": 6,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -42,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -33,
@@ -166957,6 +167002,11 @@
         "date": "2026-12-24",
         "foreign": 34,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 380,
+        "trust": 1
       }
     ]
   },
@@ -167297,14 +167347,9 @@
       "auditor": "勤業眾信聯合會計師事務所",
       "englishName": "BIOSTAR"
     },
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 2465,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -2758,
@@ -167749,6 +167794,11 @@
         "date": "2026-12-24",
         "foreign": 94,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 15,
+        "trust": 0
       }
     ]
   },
@@ -168066,14 +168116,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -1249,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -345,
@@ -168518,6 +168563,11 @@
         "date": "2026-12-24",
         "foreign": -207,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 201,
+        "trust": -16
       }
     ]
   },
@@ -168851,14 +168901,9 @@
       "auditor": "資誠聯合會計師事務所",
       "englishName": "Castles"
     },
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -509,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -53,
@@ -169303,6 +169348,11 @@
         "date": "2026-12-24",
         "foreign": -97,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 276,
+        "trust": 0
       }
     ]
   },
@@ -169634,14 +169684,9 @@
       "auditor": "勤業眾信聯合會計師事務所",
       "englishName": "ADLINK"
     },
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -344,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -799,
@@ -170086,6 +170131,11 @@
         "date": "2026-12-24",
         "foreign": 220,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -375,
+        "trust": 0
       }
     ]
   },
@@ -170421,14 +170471,9 @@
       "auditor": "安侯建業聯合會計師事務所",
       "englishName": "FLYTECH"
     },
-    "foreignBuyStreak": 6,
-    "trustBuyStreak": 0,
+    "foreignBuyStreak": 0,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -991,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 376,
@@ -170873,6 +170918,11 @@
         "date": "2026-12-24",
         "foreign": 124,
         "trust": -1
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -213,
+        "trust": 1
       }
     ]
   },
@@ -171197,14 +171247,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 7,
-    "trustBuyStreak": 0,
+    "foreignBuyStreak": 0,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -86,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -79,
@@ -171649,6 +171694,11 @@
         "date": "2026-12-24",
         "foreign": 136,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -663,
+        "trust": 139
       }
     ]
   },
@@ -171987,11 +172037,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -100,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 122,
@@ -172436,6 +172481,11 @@
         "date": "2026-12-24",
         "foreign": -137,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -212,
+        "trust": 0
       }
     ]
   },
@@ -172756,11 +172806,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 11,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -162,
@@ -173205,6 +173250,11 @@
         "date": "2026-12-24",
         "foreign": -768,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -123,
+        "trust": 0
       }
     ]
   },
@@ -173531,14 +173581,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -30,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 57,
@@ -173983,6 +174028,11 @@
         "date": "2026-12-24",
         "foreign": 1,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -242,
+        "trust": -1
       }
     ]
   },
@@ -174321,11 +174371,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -3674,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -69,
@@ -174770,6 +174815,11 @@
         "date": "2026-12-24",
         "foreign": -370,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -227,
+        "trust": 0
       }
     ]
   },
@@ -175105,14 +175155,9 @@
       "auditor": "勤業眾信聯合會計師事務所",
       "englishName": "TSEC"
     },
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 522,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -250,
@@ -175557,6 +175602,11 @@
         "date": "2026-12-24",
         "foreign": 803,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 532,
+        "trust": 0
       }
     ]
   },
@@ -175895,14 +175945,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 14,
+    "foreignBuyStreak": 15,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -143,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -135,
@@ -176347,6 +176392,11 @@
         "date": "2026-12-24",
         "foreign": 75,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 85,
+        "trust": 0
       }
     ]
   },
@@ -176687,14 +176737,9 @@
       "auditor": "安侯建業聯合會計師事務所",
       "englishName": "HDRE"
     },
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -32,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -100,
@@ -177139,6 +177184,11 @@
         "date": "2026-12-24",
         "foreign": 53,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -23,
+        "trust": -2
       }
     ]
   },
@@ -177472,14 +177522,9 @@
       "auditor": "資誠聯合會計師事務所",
       "englishName": "C.C.P."
     },
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 21,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -85,
@@ -177924,6 +177969,11 @@
         "date": "2026-12-24",
         "foreign": 19,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 68,
+        "trust": 0
       }
     ]
   },
@@ -178247,14 +178297,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
-    "trustBuyStreak": 0,
+    "foreignBuyStreak": 2,
+    "trustBuyStreak": 1,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -477,
-        "trust": 1
-      },
       {
         "date": "2026-08-17",
         "foreign": -1132,
@@ -178699,6 +178744,11 @@
         "date": "2026-12-24",
         "foreign": 113,
         "trust": -2
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 81,
+        "trust": 23
       }
     ]
   },
@@ -179022,14 +179072,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -45,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 26,
@@ -179474,6 +179519,11 @@
         "date": "2026-12-24",
         "foreign": 278,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 160,
+        "trust": 0
       }
     ]
   },
@@ -179814,13 +179864,8 @@
       "englishName": "QCI"
     },
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 13,
+    "trustBuyStreak": 14,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 6634,
-        "trust": 148
-      },
       {
         "date": "2026-08-17",
         "foreign": 5525,
@@ -180265,6 +180310,11 @@
         "date": "2026-12-24",
         "foreign": -5460,
         "trust": 13246
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -1227,
+        "trust": 2726
       }
     ]
   },
@@ -180587,11 +180637,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -20,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -13,
@@ -181036,6 +181081,11 @@
         "date": "2026-12-24",
         "foreign": 0,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -2,
+        "trust": 0
       }
     ]
   },
@@ -181356,13 +181406,8 @@
     },
     "companyProfile": {},
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 5,
+    "trustBuyStreak": 6,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -1662,
-        "trust": 451
-      },
       {
         "date": "2026-08-17",
         "foreign": 4126,
@@ -181807,6 +181852,11 @@
         "date": "2026-12-24",
         "foreign": -1588,
         "trust": 1171
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -2266,
+        "trust": 234
       }
     ]
   },
@@ -182141,13 +182191,8 @@
       "englishName": "HUAKU"
     },
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 7,
+    "trustBuyStreak": 8,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -416,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -287,
@@ -182591,6 +182636,11 @@
       {
         "date": "2026-12-24",
         "foreign": -951,
+        "trust": 4031
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -1080,
         "trust": 3930
       }
     ]
@@ -183705,11 +183755,6 @@
     "trustBuyStreak": 0,
     "institutionalHistory": [
       {
-        "date": "2026-08-14",
-        "foreign": 384,
-        "trust": 0
-      },
-      {
         "date": "2026-08-17",
         "foreign": 312,
         "trust": 0
@@ -184153,6 +184198,11 @@
         "date": "2026-12-24",
         "foreign": -97,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -190,
+        "trust": 0
       }
     ]
   },
@@ -184472,14 +184522,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 22,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 36,
@@ -184924,6 +184969,11 @@
         "date": "2026-12-24",
         "foreign": 22,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 36,
+        "trust": 0
       }
     ]
   },
@@ -185243,14 +185293,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 5,
+    "foreignBuyStreak": 6,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -115,
-        "trust": -45
-      },
       {
         "date": "2026-08-17",
         "foreign": 119,
@@ -185695,6 +185740,11 @@
         "date": "2026-12-24",
         "foreign": 226,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 284,
+        "trust": -7
       }
     ]
   },
@@ -186016,14 +186066,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 2,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -30,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 342,
@@ -186468,6 +186513,11 @@
         "date": "2026-12-24",
         "foreign": 3,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -3,
+        "trust": 0
       }
     ]
   },
@@ -186787,14 +186837,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 2,
+    "foreignBuyStreak": 3,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-06-18",
-        "foreign": -11,
-        "trust": 0
-      },
       {
         "date": "2026-06-22",
         "foreign": 0,
@@ -187239,6 +187284,11 @@
         "date": "2026-12-24",
         "foreign": 6,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 14,
+        "trust": 0
       }
     ]
   },
@@ -187572,14 +187622,9 @@
       "auditor": "安侯建業聯合會計師事務所",
       "englishName": "ATE ENERGY.INC"
     },
-    "foreignBuyStreak": 4,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -236,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 1204,
@@ -188024,6 +188069,11 @@
         "date": "2026-12-24",
         "foreign": 155,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -122,
+        "trust": 0
       }
     ]
   },
@@ -188346,11 +188396,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -4,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 157,
@@ -188795,6 +188840,11 @@
         "date": "2026-12-24",
         "foreign": -20,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -16,
+        "trust": 0
       }
     ]
   },
@@ -189114,14 +189164,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 2079,
-        "trust": -9
-      },
       {
         "date": "2026-08-17",
         "foreign": -323,
@@ -189566,6 +189611,11 @@
         "date": "2026-12-24",
         "foreign": 137,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 953,
+        "trust": 0
       }
     ]
   },
@@ -189886,13 +189936,8 @@
     },
     "companyProfile": {},
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 3,
+    "trustBuyStreak": 4,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 7906,
-        "trust": 8
-      },
       {
         "date": "2026-08-17",
         "foreign": 24586,
@@ -190337,6 +190382,11 @@
         "date": "2026-12-24",
         "foreign": -1363,
         "trust": 926
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -2168,
+        "trust": 1378
       }
     ]
   },
@@ -190661,11 +190711,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 2594,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 12,
@@ -191110,6 +191155,11 @@
         "date": "2026-12-24",
         "foreign": -512,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -1426,
+        "trust": 0
       }
     ]
   },
@@ -191430,13 +191480,8 @@
     },
     "companyProfile": {},
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 7,
+    "trustBuyStreak": 8,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 1716,
-        "trust": 20
-      },
       {
         "date": "2026-08-17",
         "foreign": 23735,
@@ -191881,6 +191926,11 @@
         "date": "2026-12-24",
         "foreign": -705,
         "trust": 2718
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -2922,
+        "trust": 3459
       }
     ]
   },
@@ -192228,14 +192278,9 @@
       "auditor": "安侯建業聯合會計師事務所",
       "englishName": "EMIC"
     },
-    "foreignBuyStreak": 2,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -64,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 393,
@@ -192680,6 +192725,11 @@
         "date": "2026-12-24",
         "foreign": 81,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -37,
+        "trust": 0
       }
     ]
   },
@@ -192999,14 +193049,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 6,
+    "foreignBuyStreak": 7,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 14819,
-        "trust": -29
-      },
       {
         "date": "2026-08-17",
         "foreign": 17941,
@@ -193451,6 +193496,11 @@
         "date": "2026-12-24",
         "foreign": 820,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 259,
+        "trust": -6
       }
     ]
   },
@@ -193770,14 +193820,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 11,
+    "foreignBuyStreak": 12,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -16124,
-        "trust": 451
-      },
       {
         "date": "2026-08-17",
         "foreign": 23724,
@@ -194222,6 +194267,11 @@
         "date": "2026-12-24",
         "foreign": 20475,
         "trust": -28716
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 13979,
+        "trust": -17598
       }
     ]
   },
@@ -194541,14 +194591,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-07-09",
-        "foreign": 633,
-        "trust": 0
-      },
       {
         "date": "2026-07-13",
         "foreign": -231,
@@ -194993,6 +195038,11 @@
         "date": "2026-12-24",
         "foreign": 51,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -119,
+        "trust": 0
       }
     ]
   },
@@ -195315,11 +195365,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 34,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 923,
@@ -195764,6 +195809,11 @@
         "date": "2026-12-24",
         "foreign": -114,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -127,
+        "trust": 0
       }
     ]
   },
@@ -196086,11 +196136,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 1,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 1,
@@ -196535,6 +196580,11 @@
         "date": "2026-12-24",
         "foreign": -1,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -4,
+        "trust": 0
       }
     ]
   },
@@ -196854,14 +196904,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 4,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -3,
@@ -197306,6 +197351,11 @@
         "date": "2026-12-24",
         "foreign": 0,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 1,
+        "trust": 0
       }
     ]
   },
@@ -197635,11 +197685,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-06-29",
-        "foreign": 54,
-        "trust": 0
-      },
       {
         "date": "2026-06-30",
         "foreign": -37,
@@ -198084,6 +198129,11 @@
         "date": "2026-12-24",
         "foreign": -8,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -48,
+        "trust": 0
       }
     ]
   },
@@ -198408,13 +198458,8 @@
     },
     "companyProfile": {},
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 8,
+    "trustBuyStreak": 9,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 1861,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -704,
@@ -198859,6 +198904,11 @@
         "date": "2026-12-24",
         "foreign": -1970,
         "trust": 5660
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -591,
+        "trust": 5387
       }
     ]
   },
@@ -199185,14 +199235,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 7,
+    "foreignBuyStreak": 8,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -22,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -7,
@@ -199637,6 +199682,11 @@
         "date": "2026-12-24",
         "foreign": 20,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 30,
+        "trust": 0
       }
     ]
   },
@@ -199962,14 +200012,9 @@
       "auditor": "正風聯合會計師事務所",
       "englishName": "CIS"
     },
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -78,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -1213,
@@ -200414,6 +200459,11 @@
         "date": "2026-12-24",
         "foreign": 126,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -215,
+        "trust": 0
       }
     ]
   },
@@ -200750,11 +200800,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 589,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -915,
@@ -201199,6 +201244,11 @@
         "date": "2026-12-24",
         "foreign": -88,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -155,
+        "trust": 0
       }
     ]
   },
@@ -201473,11 +201523,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -67,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 64,
@@ -201922,6 +201967,11 @@
         "date": "2026-12-24",
         "foreign": -9,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -71,
+        "trust": 0
       }
     ]
   },
@@ -202244,11 +202294,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-05-29",
-        "foreign": 60,
-        "trust": 0
-      },
       {
         "date": "2026-06-01",
         "foreign": 43,
@@ -202693,6 +202738,11 @@
         "date": "2026-12-24",
         "foreign": -1,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -9,
+        "trust": 0
       }
     ]
   },
@@ -203014,14 +203064,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 10,
-    "trustBuyStreak": 0,
+    "foreignBuyStreak": 0,
+    "trustBuyStreak": 8,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -823,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 349,
@@ -203465,7 +203510,12 @@
       {
         "date": "2026-12-24",
         "foreign": 130,
-        "trust": 0
+        "trust": 97
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -1408,
+        "trust": 397
       }
     ]
   },
@@ -203787,14 +203837,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -506,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -67,
@@ -204239,6 +204284,11 @@
         "date": "2026-12-24",
         "foreign": -41,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 291,
+        "trust": -4
       }
     ]
   },
@@ -204572,11 +204622,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -332,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -127,
@@ -205021,6 +205066,11 @@
         "date": "2026-12-24",
         "foreign": -380,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -97,
+        "trust": 0
       }
     ]
   },
@@ -205356,14 +205406,9 @@
       "auditor": "勤業眾信聯合會計師事務所",
       "englishName": "TMB"
     },
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -140,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -340,
@@ -205808,6 +205853,11 @@
         "date": "2026-12-24",
         "foreign": 22,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -721,
+        "trust": 0
       }
     ]
   },
@@ -206129,14 +206179,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -289,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 204,
@@ -206581,6 +206626,11 @@
         "date": "2026-12-24",
         "foreign": 188,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -194,
+        "trust": 0
       }
     ]
   },
@@ -206900,14 +206950,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -694,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 80,
@@ -207352,6 +207397,11 @@
         "date": "2026-12-24",
         "foreign": 59,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -15,
+        "trust": 0
       }
     ]
   },
@@ -207673,14 +207723,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 4,
-    "trustBuyStreak": 15,
+    "foreignBuyStreak": 0,
+    "trustBuyStreak": 16,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 448,
-        "trust": 12
-      },
       {
         "date": "2026-08-17",
         "foreign": -772,
@@ -208125,6 +208170,11 @@
         "date": "2026-12-24",
         "foreign": 184,
         "trust": 269
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -823,
+        "trust": 469
       }
     ]
   },
@@ -208451,11 +208501,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -2,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -7,
@@ -208900,6 +208945,11 @@
         "date": "2026-12-24",
         "foreign": -8,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -2,
+        "trust": 0
       }
     ]
   },
@@ -209228,14 +209278,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
-    "trustBuyStreak": 12,
+    "foreignBuyStreak": 0,
+    "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -142,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 131,
@@ -209680,6 +209725,11 @@
         "date": "2026-12-24",
         "foreign": 215,
         "trust": 175
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -212,
+        "trust": 0
       }
     ]
   },
@@ -210002,11 +210052,6 @@
     "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -650,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -621,
@@ -210451,6 +210496,11 @@
         "date": "2026-12-24",
         "foreign": -50,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -351,
+        "trust": 0
       }
     ]
   },
@@ -210776,14 +210826,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-10",
-        "foreign": -8,
-        "trust": 0
-      },
       {
         "date": "2026-08-11",
         "foreign": -4,
@@ -211228,6 +211273,11 @@
         "date": "2026-12-24",
         "foreign": 15,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -4,
+        "trust": 0
       }
     ]
   },
@@ -211568,14 +211618,9 @@
       "auditor": "資誠聯合會計師事務所",
       "englishName": "CHC"
     },
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -89,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 7,
@@ -212020,6 +212065,11 @@
         "date": "2026-12-24",
         "foreign": 71,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 54,
+        "trust": 0
       }
     ]
   },
@@ -212355,14 +212405,9 @@
       "auditor": "勤業眾信聯合會計師事務所",
       "englishName": "ApexBio"
     },
-    "foreignBuyStreak": 2,
+    "foreignBuyStreak": 3,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -40,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -39,
@@ -212805,6 +212850,11 @@
       },
       {
         "date": "2026-12-24",
+        "foreign": 14,
+        "trust": 0
+      },
+      {
+        "date": "2026-12-28",
         "foreign": 14,
         "trust": 0
       }
@@ -213897,7 +213947,7 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
       {
@@ -214198,6 +214248,11 @@
       {
         "date": "2026-12-24",
         "foreign": 0,
+        "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 1,
         "trust": 0
       }
     ]
@@ -214518,14 +214573,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
-    "trustBuyStreak": 7,
+    "foreignBuyStreak": 1,
+    "trustBuyStreak": 8,
     "institutionalHistory": [
-      {
-        "date": "2026-07-03",
-        "foreign": 180,
-        "trust": 14
-      },
       {
         "date": "2026-07-06",
         "foreign": 911,
@@ -214970,6 +215020,11 @@
         "date": "2026-12-24",
         "foreign": -1076,
         "trust": 4086
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 510,
+        "trust": 3405
       }
     ]
   },
@@ -215290,13 +215345,8 @@
     },
     "companyProfile": {},
     "foreignBuyStreak": 0,
-    "trustBuyStreak": 1,
+    "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 100,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -146,
@@ -215741,6 +215791,11 @@
         "date": "2026-12-24",
         "foreign": -1,
         "trust": 8
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -14,
+        "trust": 0
       }
     ]
   },
@@ -215956,14 +216011,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-10",
-        "foreign": 122,
-        "trust": 0
-      },
       {
         "date": "2026-08-11",
         "foreign": 11,
@@ -216408,6 +216458,11 @@
         "date": "2026-12-24",
         "foreign": -27,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 31,
+        "trust": 0
       }
     ]
   },
@@ -216727,14 +216782,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -18,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 23,
@@ -217179,6 +217229,11 @@
         "date": "2026-12-24",
         "foreign": 10,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -5,
+        "trust": 0
       }
     ]
   },
@@ -217498,14 +217553,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 0,
+    "foreignBuyStreak": 1,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -1475,
-        "trust": 2204
-      },
       {
         "date": "2026-08-17",
         "foreign": -724,
@@ -217950,6 +218000,11 @@
         "date": "2026-12-24",
         "foreign": -564,
         "trust": -48
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 207,
+        "trust": -60
       }
     ]
   },
@@ -218269,14 +218324,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 2,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -143,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -112,
@@ -218721,6 +218771,11 @@
         "date": "2026-12-24",
         "foreign": 61,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": 7,
+        "trust": 0
       }
     ]
   },
@@ -219054,14 +219109,9 @@
       "auditor": "安侯建業聯合會計師事務所",
       "englishName": "Dyaco"
     },
-    "foreignBuyStreak": 1,
+    "foreignBuyStreak": 0,
     "trustBuyStreak": 0,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": 208,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": -196,
@@ -219506,6 +219556,11 @@
         "date": "2026-12-24",
         "foreign": 19,
         "trust": 0
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -7,
+        "trust": 0
       }
     ]
   },
@@ -219825,14 +219880,9 @@
       ]
     },
     "companyProfile": {},
-    "foreignBuyStreak": 6,
-    "trustBuyStreak": 1,
+    "foreignBuyStreak": 0,
+    "trustBuyStreak": 2,
     "institutionalHistory": [
-      {
-        "date": "2026-08-14",
-        "foreign": -60,
-        "trust": 0
-      },
       {
         "date": "2026-08-17",
         "foreign": 48,
@@ -220277,6 +220327,11 @@
         "date": "2026-12-24",
         "foreign": 36,
         "trust": 70
+      },
+      {
+        "date": "2026-12-28",
+        "foreign": -1,
+        "trust": 10
       }
     ]
   }
